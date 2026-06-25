@@ -1,0 +1,12 @@
+# Jittor 1.3.11
+# JittorGeometric (git+https://github.com/AlgRUC/JittorGeometric.git)
+numpy<2.0
+scipy<1.14
+pandas
+scikit-learn
+tqdm
+pymetis
+PyYAML
+einops
+networkx
+huggingface-hub
